@@ -1,0 +1,19 @@
+h1 {
+  color:#1d4de8;
+  text-align: center;
+  margin-top: 80px;
+}
+body {
+  background-color: #eef;
+}
+input{
+  padding: 10px;
+  margin-bottom: 30px;
+  display:  block;
+}
+button {
+  border-radius: 10px;
+  color: white;
+  background-color: #1d4de8;
+  padding: 10px;
+}
